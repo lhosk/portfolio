@@ -53,6 +53,7 @@ PORTFOLIO/
 │   ├── assets/
 │   │   ├── certificates/
 │   │   ├── images/
+│   │   │   ├── gitfiler/
 │   │   │   ├── ruckus/
 │   │   │   ├── soccerdata/
 │   │   │   └── thorium/
@@ -106,6 +107,7 @@ PORTFOLIO/
 │   │   │   ├── cnn.js
 │   │   │   ├── connect4.js
 │   │   │   ├── detection.js
+│   │   │   ├── gitfiler.js
 │   │   │   ├── gl.js
 │   │   │   ├── mcs.js
 │   │   │   ├── mcsapf.js

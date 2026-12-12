@@ -52,7 +52,7 @@ function HomePage() {
         <div style={{ flex: '1 1 440px', minWidth: 0, containerType: 'inline-size' }}>
           <div className="fade-up" style={{ ...style_home_eyebrow, ...fadeDelay(0) }}>2026 Portfolio</div>
           <h1 className="fade-up" style={{ ...style_home_name, ...fadeDelay(1) }}>
-            LUCAS HOSKIN<span style={{ color: colors.accent }}>.</span>
+            LUCAS HOSKIN
           </h1>
           <div className="fade-up" style={{ ...style_home_eyebrow, color: colors.muted, ...fadeDelay(2) }}>Raleigh, North Carolina</div>
           <p className="fade-up" style={{ ...style_home_subtitle, ...fadeDelay(3) }}>

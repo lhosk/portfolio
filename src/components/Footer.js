@@ -17,7 +17,7 @@ function Footer() {
       <div style={{ ...style_container, display: 'flex', flexWrap: 'wrap', gap: '6px 24px', justifyContent: 'space-between', alignItems: 'center', paddingTop: '10px', paddingBottom: '12px' }}>
         <div style={{ display: 'flex', flexWrap: 'wrap', alignItems: 'baseline', gap: '4px 12px' }}>
           <span style={{ fontSize: '13px', letterSpacing: '1.2px' }}>
-            LUCAS HOSKIN<span style={{ color: colors.accent }}>.</span>
+            LUCAS HOSKIN
           </span>
           <span style={{ fontFamily: fonts.mono, fontSize: '11.5px', fontWeight: 400, color: colors.faint }}>
             Raleigh, NC · <LocalTime />

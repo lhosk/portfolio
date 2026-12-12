@@ -14,6 +14,7 @@ import NotFound from './pages/NotFound';
 const Cnn = lazy(() => import('./pages/projects/cnn'));
 const Connect4 = lazy(() => import('./pages/projects/connect4'));
 const Detection = lazy(() => import('./pages/projects/detection'));
+const GitFiler = lazy(() => import('./pages/projects/gitfiler'));
 const Gl = lazy(() => import('./pages/projects/gl'));
 const Mcs = lazy(() => import('./pages/projects/mcs'));
 const McsApf = lazy(() => import('./pages/projects/mcsapf'));
@@ -58,6 +59,7 @@ function App() {
             <Route path="/projects/cnn" element={<Cnn />} />
             <Route path="/projects/connect4" element={<Connect4 />} />
             <Route path="/projects/detection" element={<Detection />} />
+            <Route path="/projects/gitfiler" element={<GitFiler />} />
             <Route path="/projects/gl" element={<Gl />} />
             <Route path="/projects/mcs" element={<Mcs />} />
             <Route path="/projects/mcsapf" element={<McsApf />} />

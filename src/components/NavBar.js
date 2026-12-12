@@ -41,7 +41,7 @@ function NavBar() {
       <header style={style_nav}>
         <div style={style_nav_inner}>
           <Link to="/" style={style_nav_logo} aria-label="Lucas Hoskin, home" onClick={() => setMenuOpen(false)}>
-            LUCAS HOSKIN<span style={{ color: colors.accent }}>.</span>
+            LUCAS HOSKIN
           </Link>
 
           {!isMobile && (
