@@ -1,10 +1,11 @@
 {
   "files": {
     "main.css": "/portfolio/static/css/main.4b0000a0.css",
-    "main.js": "/portfolio/static/js/main.f56b28a2.js",
+    "main.js": "/portfolio/static/js/main.3a3cbd66.js",
     "static/js/619.74fc7083.chunk.js": "/portfolio/static/js/619.74fc7083.chunk.js",
     "static/js/906.28753606.chunk.js": "/portfolio/static/js/906.28753606.chunk.js",
     "static/js/279.c3d87089.chunk.js": "/portfolio/static/js/279.c3d87089.chunk.js",
+    "static/js/346.90afe755.chunk.js": "/portfolio/static/js/346.90afe755.chunk.js",
     "static/js/319.86f3560e.chunk.js": "/portfolio/static/js/319.86f3560e.chunk.js",
     "static/js/833.320c8cc1.chunk.js": "/portfolio/static/js/833.320c8cc1.chunk.js",
     "static/js/363.c78fdffa.chunk.js": "/portfolio/static/js/363.c78fdffa.chunk.js",
@@ -44,6 +45,7 @@
     "static/media/touch_heatmap_dual.png": "/portfolio/static/media/touch_heatmap_dual.c5dca3749d9fe5e710a9.png",
     "static/media/detector_time_plots.png": "/portfolio/static/media/detector_time_plots.f1323f52d30201c153d8.png",
     "static/media/rlgl.png": "/portfolio/static/media/rlgl.f2878ccaa781f79d0751.png",
+    "static/media/files_view.png": "/portfolio/static/media/files_view.0d4497f0c4aaa78be68e.png",
     "static/media/club_popup.png": "/portfolio/static/media/club_popup.754ddf2c1292b7412272.png",
     "static/media/playoff_bracket.png": "/portfolio/static/media/playoff_bracket.1ece7398cc873c5e536b.png",
     "static/media/table.png": "/portfolio/static/media/table.b5ced1403ee68d6b395a.png",
@@ -68,10 +70,12 @@
     "static/media/stochastic_waveheight.png": "/portfolio/static/media/stochastic_waveheight.21f4021a314154a42e46.png",
     "static/media/driver_heatmaps.png": "/portfolio/static/media/driver_heatmaps.1a62f316e1c2b7f7d80d.png",
     "static/media/comparing.png": "/portfolio/static/media/comparing.a633e646a42558f1fda8.png",
+    "static/media/layers_view.png": "/portfolio/static/media/layers_view.0bd01ed2a06b7ba67239.png",
     "static/media/discipline.png": "/portfolio/static/media/discipline.fbc1a5a4e9a02e0fdadf.png",
     "static/media/shot_maps.png": "/portfolio/static/media/shot_maps.376164c853e25d795ee2.png",
     "static/media/stochastic_period.png": "/portfolio/static/media/stochastic_period.68997f922ad62f7d039e.png",
     "static/media/phone_my_team.png": "/portfolio/static/media/phone_my_team.456497317d82c8806ff2.png",
+    "static/media/start_screen.png": "/portfolio/static/media/start_screen.a27ba5c8a0942966225e.png",
     "static/media/KaTeX_AMS-Regular.ttf": "/portfolio/static/media/KaTeX_AMS-Regular.853be92419a6c3766b9a.ttf",
     "static/media/shot_maps_vs_all.png": "/portfolio/static/media/shot_maps_vs_all.2de56134dd67424b95ce.png",
     "static/media/parallel2.png": "/portfolio/static/media/parallel2.b4ce38b9505259d10372.png",
@@ -145,10 +149,11 @@
     "static/media/KaTeX_Size3-Regular.woff2": "/portfolio/static/media/KaTeX_Size3-Regular.e1951519f6f0596f7356.woff2",
     "index.html": "/portfolio/index.html",
     "main.4b0000a0.css.map": "/portfolio/static/css/main.4b0000a0.css.map",
-    "main.f56b28a2.js.map": "/portfolio/static/js/main.f56b28a2.js.map",
+    "main.3a3cbd66.js.map": "/portfolio/static/js/main.3a3cbd66.js.map",
     "619.74fc7083.chunk.js.map": "/portfolio/static/js/619.74fc7083.chunk.js.map",
     "906.28753606.chunk.js.map": "/portfolio/static/js/906.28753606.chunk.js.map",
     "279.c3d87089.chunk.js.map": "/portfolio/static/js/279.c3d87089.chunk.js.map",
+    "346.90afe755.chunk.js.map": "/portfolio/static/js/346.90afe755.chunk.js.map",
     "319.86f3560e.chunk.js.map": "/portfolio/static/js/319.86f3560e.chunk.js.map",
     "833.320c8cc1.chunk.js.map": "/portfolio/static/js/833.320c8cc1.chunk.js.map",
     "363.c78fdffa.chunk.js.map": "/portfolio/static/js/363.c78fdffa.chunk.js.map",
@@ -178,6 +183,6 @@
   },
   "entrypoints": [
     "static/css/main.4b0000a0.css",
-    "static/js/main.f56b28a2.js"
+    "static/js/main.3a3cbd66.js"
   ]
 }
