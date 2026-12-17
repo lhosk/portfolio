@@ -28,7 +28,6 @@ function SoccerData() {
     <DetailPage title="2026 World Cup Analytics"
       stack="Python · Pandas · SQLite · Matplotlib · mplsoccer · SciPy · scikit-learn · Jupyter · Web Scraping · Opta + SofaScore Event Data"
       links={[
-        { label: "View on GitHub", href: "https://github.com/lhosk/soccerdata" },
         { label: "@GukasCOL on X", href: "https://x.com/GukasCOL" },
       ]}>
       <Card label="Overview">
